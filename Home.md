@@ -1,3 +1,6 @@
+# Wiki DEPRECATED!! content moved to <https://github.com/r-devel/translations>
+
+
 # Getting started
 
 Welcome to the translation adventure in R! [🚀](https://emojiterra.com/rocket/)
